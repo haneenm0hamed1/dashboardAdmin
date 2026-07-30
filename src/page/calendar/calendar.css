@@ -1,0 +1,92 @@
+.fc {
+  max-width: 100%;
+  margin: 0 auto;
+  --fc-button-bg-color: #B76C49;
+  --fc-button-border-color: #B76C49;
+  --fc-button-hover-bg-color: #8f4d2f;
+  --fc-button-hover-border-color: #8f4d2f;
+  --fc-button-active-bg-color: #F8AE29;
+  --fc-button-active-border-color: #F8AE29;
+  --fc-event-bg-color: #B76C49;
+  --fc-event-border-color: #8f4d2f;
+  --fc-event-text-color: #ffffff;
+  --fc-today-bg-color: rgba(183, 108, 73, 0.15);
+}
+
+.fc .fc-toolbar-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+/* Customizing FullCalendar Buttons to match New Palette */
+.fc .fc-button-primary {
+  background-color: #B76C49 !important;
+  border-color: #B76C49 !important;
+  color: #ffffff !important;
+  text-transform: capitalize;
+  box-shadow: 0px 2px 4px rgba(183, 108, 73, 0.25);
+  font-weight: 500;
+}
+
+.fc .fc-button-primary:hover {
+  background-color: #8f4d2f !important;
+  border-color: #8f4d2f !important;
+}
+
+.fc .fc-button-primary:not(:disabled).fc-button-active,
+.fc .fc-button-primary:not(:disabled):active {
+  background-color: #F8AE29 !important;
+  border-color: #F8AE29 !important;
+  color: #041421 !important;
+  box-shadow: inset 0px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.fc .fc-button-primary:disabled {
+  background-color: #c9815e !important;
+  border-color: #c9815e !important;
+  opacity: 0.65;
+}
+
+/* Customizing Calendar Events */
+.fc-event, 
+.fc-daygrid-event {
+  background-color: #B76C49 !important;
+  border-color: #8f4d2f !important;
+  color: #ffffff !important;
+  border-radius: 4px;
+  padding: 2px 6px;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.fc-event-dot {
+  background-color: #B76C49 !important;
+}
+
+/* Highlighting Today's Date */
+.fc .fc-day-today {
+  background-color: rgba(248, 174, 41, 0.12) !important;
+}
+
+/* Responsive Media Queries for FullCalendar on Mobile */
+@media (max-width: 600px) {
+  .fc .fc-toolbar {
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+  }
+
+  .fc .fc-toolbar-title {
+    font-size: 1.05rem;
+    text-align: center;
+  }
+
+  .fc .fc-button {
+    padding: 4px 8px !important;
+    font-size: 0.775rem !important;
+  }
+}
+
+
+
+
